@@ -1,0 +1,267 @@
+body {
+  background-color: white;
+  min-height: 100vh;
+  margin: 0;
+}
+.flex {
+  display: flex;
+}
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.left-column {
+  height: 100vh;
+  width: 30vw;
+  background-color: black;
+  position: relative;
+}
+.colored-card,
+.gray-card {
+  height: 240px;
+  width: 450px;
+  border-radius: 30px;
+  position: absolute;
+  box-sizing: border-box;
+}
+
+.colored-card {
+  background: linear-gradient(90deg, #47a2ff, #d53aff, #ff834a);
+  right: -30%;
+  top: 50px;
+  color: white;
+  display: flex;
+  padding: 30px;
+  flex-direction: column;
+}
+.flex-bottom-card {
+  display: flex;
+}
+.card-number {
+  font-size: 1.75rem;
+  margin: 50px auto 30px 0px;
+  letter-spacing: 0.21rem;
+}
+.gray-card {
+  background: linear-gradient(45deg, white, #979797);
+  right: -40%;
+  bottom: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.bottom-card {
+  font-size: 0.875rem;
+  letter-spacing: 0.125rem;
+  font-weight: medium;
+  justify-content: space-between;
+  display: flex;
+}
+
+.white-circle {
+  width: 47px;
+  height: 47px;
+  border-radius: 30px;
+  background-color: white;
+}
+
+.opaque-circle {
+  width: 21px;
+  height: 21px;
+  border: 1px solid #ffffff;
+  border-radius: 30px;
+  bottom: 0;
+}
+
+.circles {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.right-column-bold-text {
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  font-weight: 500;
+  padding-top: 20px;
+  padding-bottom: 5px;
+}
+
+.gray-card-img {
+  margin: auto;
+}
+.black-bar {
+  width: 100%;
+  height: 40px;
+  background-color: black;
+  margin-top: 30px;
+}
+
+.gray-bar {
+  margin: 20px 50px;
+  height: 40px;
+  width: calc(100% - 100px);
+  background-color: #adb5be;
+  text-align: right;
+  color: white;
+  line-height: 40px;
+  padding-right: 10px;
+}
+.right-column {
+  margin: auto;
+  padding-bottom: 100px;
+}
+.input-text-big {
+  width: 380px;
+  height: 45px;
+  border-radius: 10px;
+  border-color: black;
+  border-width: 0.5px;
+  font-size: 1.125rem;
+}
+
+.input-text-small {
+  width: 80px;
+  height: 45px;
+  border-radius: 10px;
+  border-color: black;
+  border-width: 0.5px;
+  margin-right: 10px;
+  font-size: 1.125rem;
+}
+
+.input-text-small-CVC {
+  width: 190px;
+  height: 45px;
+  border-radius: 10px;
+  border-color: black;
+  border-width: 0.5px;
+  margin-right: 10px;
+  font-size: 1.125rem;
+}
+
+.input-text-big::placeholder,
+.input-text-small::placeholder,
+.input-text-small-CVC::placeholder {
+  color: #8e8593;
+  opacity: 1;
+}
+.right-column-valid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.confirm-button {
+  background-color: black;
+  color: white;
+  letter-spacing: 0px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  width: 100%;
+  height: 55px;
+  margin: 20px auto;
+  padding: 0px;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+.view-cards-button {
+  float: right;
+  height: 55px;
+  border: solid 1px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 20px;
+  margin-right: 20px;
+}
+.display-error {
+  color: red;
+  font-size: 0.75 rem;
+  font-weight: medium;
+}
+.input-error {
+  border: 0.5px solid #ff5050;
+}
+.left-col-text {
+  width: 50%;
+}
+.right-col-text {
+  width: 50%;
+}
+@media (max-width: 1200px) {
+  .colored-card,
+  .gray-card {
+    width: 350px;
+  }
+}
+
+@media (max-width: 384px) {
+  .flex {
+    flex-direction: column;
+  }
+
+  .left-column,
+  .right-column {
+    width: 384px;
+  }
+
+  .left-column {
+    position: relative;
+    height: 40vh;
+  }
+
+  .colored-card,
+  .gray-card {
+    height: 156px;
+    width: 285px;
+  }
+  .colored-card {
+    right: 70px;
+    top: 150px;
+    padding: 20px;
+    position: absolute;
+    z-index: 10;
+  }
+  .gray-card {
+    right: 10px;
+    bottom: 60px;
+  }
+  .card-number {
+    font-size: 1.125rem;
+    letter-spacing: 2.2px;
+    margin: 30px auto 20px 0px;
+  }
+  .bottom-card {
+    font-size: 0.5625rem;
+  }
+
+  .white-circle {
+    width: 30px;
+    height: 30px;
+  }
+  .opaque-circle {
+    width: 13.5px;
+    height: 13.5px;
+  }
+  .input-text-small-CVC {
+    margin-left: 10px;
+    width: 150px;
+  }
+  .input-text-big {
+    width: 350px;
+  }
+  .confirm-button {
+    width: 360px;
+  }
+  .right-column {
+    margin-top: 50px;
+    padding-left: 10px;
+  }
+  .left-column {
+    padding-left: 10px;
+  }
+}

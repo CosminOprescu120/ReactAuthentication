@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+}
+
+.login-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.login-input-group {
+  margin-bottom: 1.5rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #2d3748;
+  font-size: 1 rem;
+  letter-spacing: 2px;
+  border: none;
+  background: none;
+  box-shadow: none;
+  padding: 0;
+}
+
+.login-input {
+  background-color: white;
+  font-size: 1.125rem;
+  outline: none;
+  border: 0.5px solid black;
+  border-radius: 10px;
+  padding: 12px 15px;
+  color: #2d3748;
+  text-align: left;
+  width: 100%;
+  height: 45px;
+}
+
+.login-input:focus {
+  border-color: #47a2ff;
+  background-color: white;
+  box-shadow: 0 0 0 3px rgba(71, 162, 255, 0.15);
+}
+
+.login-input::placeholder {
+  color: #8e8593;
+  text-align: left;
+}
+
+.login-submit-button {
+  margin-top: 25px;
+  background: linear-gradient(90deg, #47a2ff, #d53aff, #ff834a);
+  height: 55px;
+  width: 100%;
+  max-width: 400px;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: white;
+  box-shadow: 0 2px 8px rgba(71, 162, 255, 0.2);
+}
+
+.login-error {
+  background-color: rgba(255, 80, 80, 0.1);
+  color: #ff5050;
+  padding: 8px 16px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 500;
+  max-width: 400px;
+  min-width: 200px;
+  border: 0.5px solid #ff5050;
+}
+
+@media (max-width: 480px) {
+  .login-input {
+    font-size: 1.125rem;
+    padding: 12px 15px;
+    height: 45px;
+  }
+
+  .login-submit-button {
+    width: 100%;
+    max-width: 350px;
+    height: 55px;
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 384px) {
+  .login-container {
+    padding: 10px;
+  }
+
+  .login-input-wrapper {
+    max-width: 350px;
+  }
+
+  .login-input {
+    width: 100%;
+  }
+
+  .login-submit-button {
+    max-width: 350px;
+  }
+}

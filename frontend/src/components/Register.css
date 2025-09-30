@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+}
+.register-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.register-container h2 {
+  text-align: center;
+  color: #1a202c;
+  margin-bottom: 2rem;
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.register-input-group {
+  margin-bottom: 1.5rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+.register-label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #2d3748;
+  font-size: 1 rem;
+  letter-spacing: 2px;
+  border: none;
+  background: none;
+  box-shadow: none;
+  padding: 0;
+}
+
+.register-input {
+  background-color: white;
+  font-size: 1.125rem;
+  outline: none;
+  border: 0.5px solid black;
+  border-radius: 10px;
+  padding: 12px 15px;
+  color: #2d3748;
+  text-align: left;
+  width: 100%;
+  height: 45px;
+}
+
+.register-input:focus {
+  border-color: #47a2ff;
+  background-color: white;
+  box-shadow: 0 0 0 3px rgba(71, 162, 255, 0.15);
+}
+
+.register-input::placeholder {
+  color: #8e8593;
+  text-align: left;
+}
+
+.register-error {
+  background-color: rgba(255, 80, 80, 0.1);
+  color: #ff5050;
+  padding: 8px 16px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 500;
+  max-width: 400px;
+  min-width: 200px;
+  border: 0.5px solid #ff5050;
+}
+
+.register-submit-button {
+  margin-top: 25px;
+  background: linear-gradient(90deg, #47a2ff, #d53aff, #ff834a);
+  height: 55px;
+  width: 100%;
+  max-width: 400px;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: white;
+  box-shadow: 0 2px 8px rgba(71, 162, 255, 0.2);
+}
+
+@media (max-width: 480px) {
+  .register-input {
+    font-size: 1.125rem;
+    padding: 12px 15px;
+    height: 45px;
+  }
+
+  .register-submit-button {
+    width: 100%;
+    max-width: 400px;
+    height: 55px;
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 384px) {
+  .register-container {
+    padding: 10px;
+  }
+
+  .register-input-group {
+    max-width: 400px;
+  }
+
+  .register-input {
+    width: 100%;
+  }
+
+  .register-submit-button {
+    max-width: 400px;
+  }
+}
